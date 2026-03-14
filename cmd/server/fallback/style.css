@@ -1,0 +1,33 @@
+/*
+ * cat-image
+ * main-text
+*/
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: whitesmoke;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+#main-text {
+  font-family: "Oswald", sans-serif;
+  color: #B7D9EC;
+  font-size: 50px;
+  text-shadow: 5px 10px 3px black;
+}
+
+#cat-image {
+  max-width: 300px;
+  max-height: 400px;
+}
