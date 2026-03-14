@@ -25,15 +25,9 @@ print(res.text)
  Exemplo de resposta:
  ```json
  {
-       "ok": "Your URL: localhost:8080/KGFNLKBQFN"
+    "ok": "Your URL: localhost:8080/KGFNLKBQFN"
  }
  ```
 
  é basicamente isso.
  espero que gostem, apesar de estar bem simples  **:3**
-
- ```
- }
- ```
-```
-```
